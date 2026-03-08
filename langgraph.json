@@ -1,0 +1,12 @@
+{
+    "dependencies": ["."],
+    "graphs": {
+      "agent": "./app/deep_research/reason_graph/graph.py:app",
+      "example_react_agent": "./app/example_agents/react_agent_python/src/react_agent/graph.py:graph",
+      "ai_researcher_agent": "./app/ai_researcher/agent.py:graph"
+    },
+    "http": {
+      "app": "api/server.py:app"
+    },
+    "env": ".env"
+  }
